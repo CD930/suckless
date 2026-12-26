@@ -210,7 +210,8 @@ static Key keys[] = {
 	{ MODKEY|ShiftMask,		XK_b,		spawn,		SHCMD("cat dox/bookmarks | dmenu -l 15") },
 	{ MODKEY,			XK_n,		spawn,		SHCMD(TERMINAL " -e neomutt") },
 	/* { MODKEY|ShiftMask,		XK_n,		spawn,		SHCMD("") }, */ 
-	{ MODKEY,			XK_m,		spawn,		{.v = (const char* []){ TERMINAL, "-e", "cmus", NULL } } },
+	/* { MODKEY,			XK_m,		spawn,		{.v = (const char* []){ TERMINAL, "-e", "cmus", NULL } } }, */
+	{ MODKEY,			XK_m,		spawn,		SHCMD("~/.local/bin/music") },
 	{ MODKEY|ShiftMask,		XK_m,		spawn,		SHCMD("pamixer -t; kill -44 $(pidof dwmblocks)") },
 
 	{ MODKEY,			XK_Left,	focusmon,	{.i = -1 } },

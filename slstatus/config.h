@@ -62,6 +62,6 @@ static const char unknown_str[] = "n/a";
 static const struct arg args[] = {
 	{ run_command,  "   %s%% |", "pamixer --get-volume" },
 	{ cpu_perc,	"   %s%% |" },
-	{ battery_perc, "   %s%% |",    "BAT0" },
+	{ ram_used, 	"   %sB |" },
 	{ datetime, 	" %s", "%d/%m %H:%M" },
 };
