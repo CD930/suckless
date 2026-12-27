@@ -16,14 +16,23 @@
 
 ## Patches
 [Fibonacci](https://dwm.suckless.org/patches/fibonacci/)
+
 [actualfullscreen](https://dwm.suckless.org/patches/actualfullscreen/)
+
 [hide vacant tags](https://dwm.suckless.org/patches/hide_vacant_tags/)
+
 [pertag](https://dwm.suckless.org/patches/pertag/)
+
 [shift-tools](https://dwm.suckless.org/patches/shift-tools/)
+
 [stacker](https://dwm.suckless.org/patches/stacker/)
+
 [steam](https://dwm.suckless.org/patches/steam/)
+
 [swallow](https://dwm.suckless.org/patches/swallow/)
+
 [vanitygaps](https://dwm.suckless.org/patches/vanitygaps/)
+
 [xresources](https://dwm.suckless.org/patches/xresources/)
 
 ## Install
